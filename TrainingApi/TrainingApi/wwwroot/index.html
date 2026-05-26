@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система учета тренировок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏋️ Система учета тренировок</h1>
+
+        <div class="form-card">
+            <h2>Новая тренировка</h2>
+            <input type="text" id="title" placeholder="Название тренировки" required>
+            <input type="text" id="author" placeholder="Автор (кто проводит)">
+            <textarea id="description" placeholder="Описание"></textarea>
+            <input type="datetime-local" id="date">
+            <select id="priority">
+                <option value="Low">Низкий</option>
+                <option value="Normal" selected>Средний</option>
+                <option value="High">Высокий</option>
+            </select>
+            <button id="createBtn">➕ Добавить тренировку</button>
+        </div>
+
+        <div class="list-card">
+            <h2>Список тренировок</h2>
+            <table id="trainingsTable">
+                <thead>
+                    <tr><th>Название</th><th>Автор</th><th>Дата</th><th>Статус</th><th>Приоритет</th><th>Действия</th></tr>
+                </thead>
+                <tbody id="trainingsBody"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
